@@ -1,10 +1,5 @@
 # Stationnement à Mersch – test technique OdM (MMTP)
 
-> « La situation est intenable, les gens ne trouvent pas de place. » Ont-ils raison ?
-
-Destinataire : conseiller senior MMTP préparant sa réponse à la commune.
-Toutes les données utilisées sont librement réutilisables (data.public.lu : CC0 / licences ouvertes ; OpenStreetMap : ODbL).
-
 ## Installation (Windows / macOS / Linux)
 
 Avec [uv](https://docs.astral.sh/uv/) (recommandé, rapide, verrouille les versions) :
@@ -30,15 +25,6 @@ uv run python scripts/03_osm_mersch.py                        # limite communale
 # puis notebooks/analyse_mersch.ipynb
 ```
 
-### Collecte P+R : pourquoi la lancer tout de suite
-L'API CFL ne donne que l'occupation **instantanée** du P+R de la gare de Mersch (405 places).
-Une série temporelle n'existe que si on la collecte soi-même → chaque jour sans collecte est perdu.
-Deux options :
-- **GitHub Actions** (recommandé) : pousser ce dépôt sur GitHub, le workflow `.github/workflows/collect_pr.yml`
-  relève toutes les 15 min et commit le CSV, même portable éteint.
-- **Local** : `--loop 600` dans un terminal laissé ouvert (s'arrête si la machine se met en veille).
-
-## Structure
 
 ```
 scripts/      collecte et préparation (numérotés dans l'ordre d'exécution)
