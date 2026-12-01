@@ -1,0 +1,57 @@
+{
+  "title": "Types de véhicules par localité",
+  "license": "cc-zero",
+  "organization": "Société Nationale de Circulation Automobile",
+  "page": "https://data.public.lu/fr/datasets/types-de-vehicules-par-localite/",
+  "retrieved_at": "2026-12-01T13:00:12.934156+00:00",
+  "resources": [
+    {
+      "title": "Types de véhicules par localité 2023_06",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/types-de-vehicules-par-localite/20230629-161935/parc-automobile-par-localite-202306.xlsx",
+      "size_mb": 0.5,
+      "downloaded": true,
+      "local_file": "Types de véhicules par localité 2023_06.xlsx"
+    },
+    {
+      "title": "Types de véhicules par localité 2022_01",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/types-de-vehicules-par-localite/20220112-111419/parc-automobile-par-localite-202201.xlsx",
+      "size_mb": 0.5,
+      "downloaded": true,
+      "local_file": "Types de véhicules par localité 2022_01.xlsx"
+    },
+    {
+      "title": "Types de véhicules par localité 2020_10",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/types-de-vehicules-par-localite/20201008-150045/parc-automobile-par-localite-202010.xlsx",
+      "size_mb": 0.5,
+      "downloaded": true,
+      "local_file": "Types de véhicules par localité 2020_10.xlsx"
+    },
+    {
+      "title": "Types de véhicules par localité 2019_02",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/types-de-vehicules-par-localite/20190416-104204/parc-automobile-par-localite-201902.xlsx",
+      "size_mb": 0.5,
+      "downloaded": true,
+      "local_file": "Types de véhicules par localité 2019_02.xlsx"
+    },
+    {
+      "title": "Types de véhicules par localité 2018_02",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/types-de-vehicules-par-localite/20180222-121239/Parc_automobile_par_localite_201802.xlsx",
+      "size_mb": 0.5,
+      "downloaded": true,
+      "local_file": "Types de véhicules par localité 2018_02.xlsx"
+    },
+    {
+      "title": "Types de véhicules par localité 2017_08",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/types-de-vehicules-par-localite/20170817-152217/Parc_automobile_par_localite_201708.xlsx",
+      "size_mb": 0.5,
+      "downloaded": true,
+      "local_file": "Types de véhicules par localité 2017_08.xlsx"
+    }
+  ]
+}

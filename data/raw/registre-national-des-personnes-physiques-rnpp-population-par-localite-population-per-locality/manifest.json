@@ -1,0 +1,308 @@
+{
+  "title": "Registre national des personnes physiques RNPP : Population par localité - Population per locality",
+  "license": "cc-zero",
+  "organization": "Centre des technologies de l'information de l'Etat",
+  "page": "https://data.public.lu/fr/datasets/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/",
+  "retrieved_at": "2026-12-01T13:00:15.527882+00:00",
+  "resources": [
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2026.09.30",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20261002-141936/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2026.09.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2026.06.30",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20260701-100307/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2026.06.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2026.03.31",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20260409-162058/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2026.03.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2025.12.31",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20260104-105558/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2025.12.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2025.09.30",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20251001-093357/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2025.09.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2025.06.30",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20250701-165207/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2025.06.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2025.03.31",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20250401-184244/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2025.03.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2024.12.31",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20250106-164641/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2024.12.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2024.09.30",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20241001-084126/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2024.09.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2024.06.30",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20240701-160736/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2024.06.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2024.03.31",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20240414-190751/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2024.03.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2023.12.31",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20240107-182727/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2023.12.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2023.09.30",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20231002-082531/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2023.09.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2023.06.30",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20230701-212202/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2023.06.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2023.03.31",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20230402-142400/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2023.03.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2022.12.31",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-population-par-localite-population-per-locality/20230108-105326/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2022.12.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2022.09.30",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20221003-075121/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2022.09.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2022.06.30",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20220704-171717/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2022.06.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2022.03.31",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20220402-225112/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2022.03.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2021.12.31",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20220101-161944/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2021.12.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2021.09.30",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20211007-083939/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2021.09.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2021.06.30",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20210704-192304/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2021.06.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2021.03.31",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20210410-205124/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2021.03.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2020.12.31",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20210102-162034/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2020.12.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2020.12.31",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20210102-162009/rnrpp-population-commune-localite.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2020.12.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2020.12.31",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20210102-161908/rnrpp-population-commune-localite.xml",
+      "size_mb": 0.2,
+      "downloaded": false
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2020.09.30",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20201005-075227/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2020.09.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2020.09.30",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20201005-075213/rnrpp-population-commune-localite.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2020.09.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2020.09.30",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20201005-075148/rnrpp-population-commune-localite.xml",
+      "size_mb": 0.2,
+      "downloaded": false
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2020.06.30",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20200709-090338/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2020.06.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2020.06.30",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20200709-090305/rnrpp-population-commune-localite.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2020.06.30"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2020.06.30",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20200709-085945/rnrpp-population-commune-localite.xml",
+      "size_mb": 0.2,
+      "downloaded": false
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2020.03.31",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20200401-175338/rnrpp-population-commune-localite.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2020.03.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2020.03.31",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20200401-175313/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2020.03.31"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2020.03.31",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20200401-175240/rnrpp-population-commune-localite.xml",
+      "size_mb": 0.2,
+      "downloaded": false
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2019",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20200103-193534/rnrpp-population-commune-localite.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2019.csv"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2019",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20200103-193511/rnrpp-population-commune-localite.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Extrait du RNPP - Résidents par localité - 2019.xlsx"
+    },
+    {
+      "title": "Extrait du RNPP - Résidents par localité - 2019",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/population-par-localite-population-per-locality/20200103-193215/rnrpp-population-commune-localite.xml",
+      "size_mb": 0.2,
+      "downloaded": false
+    }
+  ]
+}

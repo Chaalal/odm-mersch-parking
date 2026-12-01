@@ -1,0 +1,28 @@
+feuilles: ['TBLNAME']
+
+# Extrait du RNPP - Résidents par localité - 2019.xlsx / TBLNAME
+shape: (554, 4)
+
+dtypes:
+0       str
+1       str
+2       str
+3    object
+
+head(15):
+               0         1                 2           3
+0   COMMUNE_CODE   COMMUNE          LOCALITE  POPULATION
+1           1101  Beaufort          Beaufort        2580
+2           1101  Beaufort         Dillingen         245
+3           1101  Beaufort          Grundhof          60
+4           1102      Bech           Altrier         276
+5           1102      Bech              Bech         425
+6           1102      Bech        Blumenthal          37
+7           1102      Bech         Geyershof          40
+8           1102      Bech  Geyershof (Bech)           2
+9           1102      Bech       Graulinster          22
+10          1102      Bech           Hemstal         113
+11          1102      Bech          Hersberg          84
+12          1102      Bech         Kobenbour          52
+13          1102      Bech            Rippig         143
+14          1102      Bech            Zittig          79

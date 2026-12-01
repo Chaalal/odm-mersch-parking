@@ -1,0 +1,129 @@
+{
+  "title": "Catégories de permis de conduire par âge et sexe 2018-2025",
+  "license": "cc-zero",
+  "organization": "Société Nationale de Circulation Automobile",
+  "page": "https://data.public.lu/fr/datasets/categories-de-permis-de-conduire-par-age-et-sexe-2018-2025/",
+  "retrieved_at": "2026-12-01T13:00:13.538674+00:00",
+  "resources": [
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe - 2025.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018-2024/20260616-093136/categories-de-permis-de-conduire-delivres-au-luxembourg-par-age-et-sexe-2025.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe - 2025.csv"
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe - 2025.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018-2024/20260616-093115/categories-de-permis-de-conduire-delivres-au-luxembourg-par-age-et-sexe-2025.xml",
+      "size_mb": 0.0,
+      "downloaded": false
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe - 2024.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018-2024/20250130-152714/1-statistiqueageetgenre.xml",
+      "size_mb": 0.0,
+      "downloaded": false
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe - 2024.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018-2024/20250130-152656/1-statistiqueageetgenre.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe - 2024.csv"
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe - 2023.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018-2023/20240119-094956/1-statistiqueageetgenre.xml",
+      "size_mb": 0.0,
+      "downloaded": false
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe - 2023.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018-2023/20240119-094939/1-statistiqueageetgenre.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe - 2023.csv"
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe - 2022.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018-2022/20230117-114703/1-statistiqueageetgenre.xml",
+      "size_mb": 0.0,
+      "downloaded": false
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe  - 2022.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018-2022/20230117-114545/1-statistiqueageetgenre.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe  - 2022.csv"
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe  - 2021.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018-2020/20220121-152619/1-statistiqueageetgenre.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe  - 2021.csv"
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe  - 2021.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018-2020/20220121-152553/1-statistiqueageetgenre.xml",
+      "size_mb": 0.0,
+      "downloaded": false
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe  - 2020.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018-2020/20210115-150534/1-statistiqueageetgenre.xml",
+      "size_mb": 0.0,
+      "downloaded": false
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe  - 2020.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018-2020/20210115-150452/1-statistiqueageetgenre.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe  - 2020.csv"
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe  - 2019.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018/20200212-134515/1-statistiqueageetgenre.xml",
+      "size_mb": 0.0,
+      "downloaded": false
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe  - 2019.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018/20200212-133739/1-statistiqueageetgenre.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe  - 2019.csv"
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe  - 2018.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018/20190122-114424/1-statistiqueageetgenre.xml",
+      "size_mb": 0.0,
+      "downloaded": false
+    },
+    {
+      "title": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe  - 2018.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/categories-de-permis-de-conduire-par-age-et-sexe-2018/20190122-114338/1-statistiqueageetgenre.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "Catégories de permis de conduire délivrés au Luxembourg par âge et sexe  - 2018.csv"
+    }
+  ]
+}

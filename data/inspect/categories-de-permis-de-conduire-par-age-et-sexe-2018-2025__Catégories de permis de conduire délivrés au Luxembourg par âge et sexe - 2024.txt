@@ -1,0 +1,39 @@
+# Catégories de permis de conduire délivrés au Luxembourg par âge et sexe - 2024.csv
+shape: (4, 28)
+
+dtypes:
+﻿Catégorie        str
+Total_18-20     int64
+Hommes_18-20    int64
+Femmes_18-20    int64
+Total_21-24     int64
+Hommes_21-24    int64
+Femmes_21-24    int64
+Total_25-29     int64
+Hommes_25-29    int64
+Femmes_25-29    int64
+Total_30-34     int64
+Hommes_30-34    int64
+Femmes_30-34    int64
+Total_35-39     int64
+Hommes_35-39    int64
+Femmes_35-39    int64
+Total_40-44     int64
+Hommes_40-44    int64
+Femmes_40-44    int64
+Total_45-49     int64
+Hommes_45-49    int64
+Femmes_45-49    int64
+Total_50        int64
+Hommes_50       int64
+Femmes_50       int64
+Hommes          int64
+Femmes          int64
+TOTAL           int64
+
+head(15):
+  ﻿Catégorie  Total_18-20  Hommes_18-20  Femmes_18-20  Total_21-24  Hommes_21-24  Femmes_21-24  Total_25-29  Hommes_25-29  Femmes_25-29  Total_30-34  Hommes_30-34  Femmes_30-34  Total_35-39  Hommes_35-39  Femmes_35-39  Total_40-44  Hommes_40-44  Femmes_40-44  Total_45-49  Hommes_45-49  Femmes_45-49  Total_50  Hommes_50  Femmes_50  Hommes  Femmes  TOTAL
+0          A           26            25             1          107            95            12          155           132            23          117            98            19           73            67             6           62            51            11           45            39             6        68         58         10     565      88    653
+1          B         4522          2456          2066          785           409           376          637           358           279          439           230           209          264           124           140          128            56            72           58            34            24        64         27         37    3694    3203   6897
+2          C           45            38             7           90            84             6           85            82             3           97            91             6           59            52             7           47            45             2           31            29             2        29         27          2     448      35    483
+3          D            0             0             0           28            27             1           51            46             5           55            53             2           62            54             8           53            47             6           38            30             8        35         29          6     286      36    322

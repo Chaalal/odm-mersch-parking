@@ -1,0 +1,349 @@
+{
+  "title": "Registre national des personnes physiques RNPP : Pyramide d'âge par commune - population age pyramid per municipality",
+  "license": "cc-zero",
+  "organization": "Centre des technologies de l'information de l'Etat",
+  "page": "https://data.public.lu/fr/datasets/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/",
+  "retrieved_at": "2026-12-01T13:00:14.242343+00:00",
+  "resources": [
+    {
+      "title": "01-10-2026-rnrpp-pyramide-age-commune.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20261002-164400/01-10-2026-rnrpp-pyramide-age-commune.xml",
+      "size_mb": 0.3,
+      "downloaded": false
+    },
+    {
+      "title": "01-10-2026-rnrpp-pyramide-age-commune.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20261002-164359/01-10-2026-rnrpp-pyramide-age-commune.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "01-10-2026-rnrpp-pyramide-age-commune.csv"
+    },
+    {
+      "title": "01-07-2026-rnrpp-pyramide-age-commune.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20260706-115223/01-07-2026-rnrpp-pyramide-age-commune.xml",
+      "size_mb": 0.3,
+      "downloaded": false
+    },
+    {
+      "title": "01-07-2026-rnrpp-pyramide-age-commune.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20260706-115133/01-07-2026-rnrpp-pyramide-age-commune.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "01-07-2026-rnrpp-pyramide-age-commune.csv"
+    },
+    {
+      "title": "31-03-2026-rnrpp-pyramide-age-commune.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20260407-111759/31-03-2026-rnrpp-pyramide-age-commune.xml",
+      "size_mb": 0.3,
+      "downloaded": false
+    },
+    {
+      "title": "31-03-2026-rnrpp-pyramide-age-commune.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20260407-111759/31-03-2026-rnrpp-pyramide-age-commune.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "31-03-2026-rnrpp-pyramide-age-commune.csv"
+    },
+    {
+      "title": "31-03-2026-rnrpp-pyramide-age-commune.xlsx",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20260407-111759/31-03-2026-rnrpp-pyramide-age-commune.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "31-03-2026-rnrpp-pyramide-age-commune.xlsx"
+    },
+    {
+      "title": "31-12-2025-rnrpp-pyramide-age-commune.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20260105-141235/31-12-2025-rnrpp-pyramide-age-commune.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "31-12-2025-rnrpp-pyramide-age-commune.csv"
+    },
+    {
+      "title": "31-12-2025-rnrpp-pyramide-age-commune.xlsx",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20260105-141228/31-12-2025-rnrpp-pyramide-age-commune.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "31-12-2025-rnrpp-pyramide-age-commune.xlsx"
+    },
+    {
+      "title": "31-12-2025-rnrpp-pyramide-age-commune.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20260105-141221/31-12-2025-rnrpp-pyramide-age-commune.xml",
+      "size_mb": 0.3,
+      "downloaded": false
+    },
+    {
+      "title": "1-10-2025-rnrpp-pyramide-age-commune.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20251008-072107/1-10-2025-rnrpp-pyramide-age-commune.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "1-10-2025-rnrpp-pyramide-age-commune.csv"
+    },
+    {
+      "title": "1-10-2025-rnrpp-pyramide-age-commune.xlsx",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20251008-072058/1-10-2025-rnrpp-pyramide-age-commune.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "1-10-2025-rnrpp-pyramide-age-commune.xlsx"
+    },
+    {
+      "title": "1-10-2025-rnrpp-pyramide-age-commune.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20251008-072051/1-10-2025-rnrpp-pyramide-age-commune.xml",
+      "size_mb": 0.3,
+      "downloaded": false
+    },
+    {
+      "title": "1-7-2025-rnrpp-pyramide-age-commune.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20250701-085322/1-7-2025-rnrpp-pyramide-age-commune.xml",
+      "size_mb": 0.3,
+      "downloaded": false
+    },
+    {
+      "title": "1-7-2025-rnrpp-pyramide-age-commune.xlsx",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20250701-085316/1-7-2025-rnrpp-pyramide-age-commune.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "1-7-2025-rnrpp-pyramide-age-commune.xlsx"
+    },
+    {
+      "title": "1-7-2025-rnrpp-pyramide-age-commune.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20250701-085310/1-7-2025-rnrpp-pyramide-age-commune.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "1-7-2025-rnrpp-pyramide-age-commune.csv"
+    },
+    {
+      "title": "31-03-2025 rnrpp-pyramide-age-commune.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20250401-093509/rnrpp-pyramide-age-commune.xml",
+      "size_mb": 0.3,
+      "downloaded": false
+    },
+    {
+      "title": "31-03-2025 rnrpp-pyramide-age-commune.xlsx",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20250401-093445/rnrpp-pyramide-age-commune.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "31-03-2025 rnrpp-pyramide-age-commune.xlsx"
+    },
+    {
+      "title": "31-03-2025 rnrpp-pyramide-age-commune.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20250401-093430/rnrpp-pyramide-age-commune.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "31-03-2025 rnrpp-pyramide-age-commune.csv"
+    },
+    {
+      "title": "31-12-2024-rnrpp-pyramide-age-commune.xlsx",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20250103-104722/31-12-2024-rnrpp-pyramide-age-commune.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "31-12-2024-rnrpp-pyramide-age-commune.xlsx"
+    },
+    {
+      "title": "31-12-2024-rnrpp-pyramide-age-commune.xml",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20250103-104722/31-12-2024-rnrpp-pyramide-age-commune.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "31-12-2024-rnrpp-pyramide-age-commune.xml"
+    },
+    {
+      "title": "31-12-2024-rnrpp-pyramide-age-commune.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20250103-104722/31-12-2024-rnrpp-pyramide-age-commune.xml",
+      "size_mb": 0.3,
+      "downloaded": false
+    },
+    {
+      "title": "30-09-2024-rnrpp-pyramide-age-commune.csv",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20241001-162155/30-09-2024-rnrpp-pyramide-age-commune.xml",
+      "size_mb": 0.3,
+      "downloaded": false
+    },
+    {
+      "title": "30-09-2024-rnrpp-pyramide-age-commune.xlsx",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20241001-162155/30-09-2024-rnrpp-pyramide-age-commune.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "30-09-2024-rnrpp-pyramide-age-commune.xlsx"
+    },
+    {
+      "title": "30-09-2024-rnrpp-pyramide-age-commune.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20241001-162155/30-09-2024-rnrpp-pyramide-age-commune.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "30-09-2024-rnrpp-pyramide-age-commune.csv"
+    },
+    {
+      "title": "2022 pyramide d'âge par commune",
+      "format": "zip",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20240701-120242/2022-pyramide-age-commune.zip",
+      "size_mb": 0.2,
+      "downloaded": true,
+      "local_file": "2022 pyramide d'âge par commune.zip"
+    },
+    {
+      "title": "2021 pyramide d'âge par commune",
+      "format": "zip",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20240701-120156/2021-pyramide-age-commune.zip",
+      "size_mb": 0.2,
+      "downloaded": true,
+      "local_file": "2021 pyramide d'âge par commune.zip"
+    },
+    {
+      "title": "2020 pyramide d'âge par commune",
+      "format": "zip",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20240701-120111/2020-pyramide-age-commune.zip",
+      "size_mb": 0.2,
+      "downloaded": true,
+      "local_file": "2020 pyramide d'âge par commune.zip"
+    },
+    {
+      "title": "01-07-2024-rnrpp-pyramide-age-commune.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20240701-110248/01-07-2024-rnrpp-pyramide-age-commune.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "01-07-2024-rnrpp-pyramide-age-commune.csv"
+    },
+    {
+      "title": "01-07-2024-rnrpp-pyramide-age-commune.xlsx",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20240701-110240/01-07-2024-rnrpp-pyramide-age-commune.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "01-07-2024-rnrpp-pyramide-age-commune.xlsx"
+    },
+    {
+      "title": "01-07-2024-rnrpp-pyramide-age-commune.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20240701-110230/01-07-2024-rnrpp-pyramide-age-commune.xml",
+      "size_mb": 0.3,
+      "downloaded": false
+    },
+    {
+      "title": "01-04-2024-rnrpp-pyramide-age-commune.csv",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20240402-100318/01-04-2024-rnrpp-pyramide-age-commune.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "01-04-2024-rnrpp-pyramide-age-commune.csv"
+    },
+    {
+      "title": "01-04-2024-rnrpp-pyramide-age-commune.xlsx",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20240402-100309/01-04-2024-rnrpp-pyramide-age-commune.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "01-04-2024-rnrpp-pyramide-age-commune.xlsx"
+    },
+    {
+      "title": "01-04-2024-rnrpp-pyramide-age-commune.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20240402-100259/01-04-2024-rnrpp-pyramide-age-commune.xml",
+      "size_mb": 0.3,
+      "downloaded": false
+    },
+    {
+      "title": "01-01-2024-rnrpp-pyramide-age-commune.xlsx",
+      "format": "csv",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20240102-123547/01-01-2024-rnrpp-pyramide-age-commune.csv",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "01-01-2024-rnrpp-pyramide-age-commune.xlsx"
+    },
+    {
+      "title": "01-01-2024-rnrpp-pyramide-age-commune.xml",
+      "format": "xml",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20240102-123547/01-01-2024-rnrpp-pyramide-age-commune.xml",
+      "size_mb": 0.3,
+      "downloaded": false
+    },
+    {
+      "title": "01-01-2024-rnrpp-pyramide-age-commune.xlsx",
+      "format": "xlsx",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20240102-123547/01-01-2024-rnrpp-pyramide-age-commune.xlsx",
+      "size_mb": 0.0,
+      "downloaded": true,
+      "local_file": "01-01-2024-rnrpp-pyramide-age-commune.xlsx"
+    },
+    {
+      "title": "2023-pyramide-age-commune.zip",
+      "format": "zip",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20241014-104714/2023-pyramide-age-commune.zip",
+      "size_mb": 0.2,
+      "downloaded": true,
+      "local_file": "2023-pyramide-age-commune.zip"
+    },
+    {
+      "title": "2022-pyramide-age-commune.zip",
+      "format": "zip",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20241014-104600/2022-pyramide-age-commune.zip",
+      "size_mb": 0.2,
+      "downloaded": true,
+      "local_file": "2022-pyramide-age-commune.zip"
+    },
+    {
+      "title": "2021-pyramide-age-commune.zip",
+      "format": "zip",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20241014-104453/2021-pyramide-age-commune.zip",
+      "size_mb": 0.2,
+      "downloaded": true,
+      "local_file": "2021-pyramide-age-commune.zip"
+    },
+    {
+      "title": "2020-pyramide-age-commune.zip",
+      "format": "zip",
+      "url": "https://download.data.public.lu/resources/registre-national-des-personnes-physiques-rnpp-pyramide-dage-par-commune-population-age-pyramid-per-municipality/20241014-104357/2020-pyramide-age-commune.zip",
+      "size_mb": 0.3,
+      "downloaded": true,
+      "local_file": "2020-pyramide-age-commune.zip"
+    },
+    {
+      "title": "2019 pyramide d'âge par commune",
+      "format": "zip",
+      "url": "https://download.data.public.lu/resources/pyramide-dage-par-commune-population-age-pyramid-per-municipality/20201029-104417/2019-pyramide-age-commune.zip",
+      "size_mb": 0.1,
+      "downloaded": true,
+      "local_file": "2019 pyramide d'âge par commune.zip"
+    },
+    {
+      "title": "2018 pyramide d'âge par commune",
+      "format": "zip",
+      "url": "https://download.data.public.lu/resources/pyramide-dage-par-commune-population-age-pyramid-per-municipality/20201029-154718/2018-pyramide-age-commune.zip",
+      "size_mb": 0.1,
+      "downloaded": true,
+      "local_file": "2018 pyramide d'âge par commune.zip"
+    },
+    {
+      "title": "2017 pyramide d'âge par commune",
+      "format": "zip",
+      "url": "https://download.data.public.lu/resources/pyramide-dage-par-commune-population-age-pyramid-per-municipality/20201029-154752/2017-pyramide-age-commune.zip",
+      "size_mb": 0.1,
+      "downloaded": true,
+      "local_file": "2017 pyramide d'âge par commune.zip"
+    }
+  ]
+}

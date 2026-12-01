@@ -1,0 +1,59 @@
+{
+  "title": "Utilisation du sol pour les transports (2022)",
+  "license": "cc-zero",
+  "organization": "Ministère de la Mobilité et des Travaux publics",
+  "page": "https://data.public.lu/fr/datasets/utilisation-du-sol-pour-les-transports-2022/",
+  "retrieved_at": "2026-12-01T13:00:11.040602+00:00",
+  "resources": [
+    {
+      "title": "utilisation-du-sol-pour-les-transports-2022.gpkg",
+      "format": "gpkg",
+      "url": "https://download.data.public.lu/resources/utilisation-du-sol-pour-les-transports-2022/20260715-070812/utilisation-du-sol-pour-les-transports-2022.gpkg",
+      "size_mb": 327.3,
+      "downloaded": true,
+      "local_file": "utilisation-du-sol-pour-les-transports-2022.gpkg"
+    },
+    {
+      "title": "Link to the Geocatalogue (mmtp_panneaux_signalisation)",
+      "format": "html",
+      "url": "https://geocatalogue.geoportail.lu/geonetwork/srv/fre/catalog.search#/metadata/7c8d2b05-0cda-4172-8c32-620a72ad6a70",
+      "size_mb": 0.0,
+      "downloaded": false
+    },
+    {
+      "title": "API Service for Panneaux de signalisation (2022)",
+      "format": "pygeoapi",
+      "url": "https://features.geoportail.lu/collections/3418",
+      "size_mb": 0.0,
+      "downloaded": false
+    },
+    {
+      "title": "API Service for Utilisation du sol pour les transports (2022)",
+      "format": "pygeoapi",
+      "url": "https://features.geoportail.lu/collections/3417",
+      "size_mb": 0.0,
+      "downloaded": false
+    },
+    {
+      "title": "Link to the WMS",
+      "format": "html",
+      "url": "https://wms.geoportail.lu/public_map_layers/service",
+      "size_mb": 0.0,
+      "downloaded": false
+    },
+    {
+      "title": "Link to the Geocatalogue (mmtp_utilisation_sol_transports)",
+      "format": "html",
+      "url": "https://geocatalogue.geoportail.lu/geonetwork/srv/fre/catalog.search#/metadata/fccd9f11-69e8-4c48-8a1d-0d1064fe06e2",
+      "size_mb": 0.0,
+      "downloaded": false
+    },
+    {
+      "title": "URL for the map",
+      "format": "html",
+      "url": "https://map.geoportail.lu/theme/main?layers=3417-3418&opacities=1-1&version=3&time=--",
+      "size_mb": 0.0,
+      "downloaded": false
+    }
+  ]
+}
