@@ -1,33 +1,65 @@
-# Relève l'occupation des P+R CFL toutes les ~15 min et commit le CSV dans le dépôt.
-# Avantage : tourne même quand le portable est éteint, et le jury voit la collecte (reproductible).
-# Remarque : GitHub peut retarder les crons de quelques minutes – sans importance ici.
+# Collecte de l'occupation des P+R CFL.
+#
+# Les crons GitHub courts (*/15) sont souvent retardés ou sautés. On utilise donc :
+#  - une exécution longue (≈5h30, limite GitHub = 6h) qui relève toutes les 10 min
+#    et se relance elle-même à la fin (workflow_dispatch) → chaîne continue ;
+#  - un cron horaire « chien de garde » qui relance la chaîne si aucune exécution n'est en cours.
 name: collect-pr-occupancy
 
 on:
-  schedule:
-    - cron: "*/15 * * * *"
   workflow_dispatch:
+  schedule:
+    - cron: "7 * * * *"
 
 permissions:
   contents: write
-
-concurrency:
-  group: repo-writes
+  actions: write
 
 jobs:
-  collect:
+  watchdog:
+    if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
+    steps:
+      - name: relancer la chaîne si elle est arrêtée
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh run list -R "$GITHUB_REPOSITORY" -w collect-pr-occupancy -e workflow_dispatch \
+                -s in_progress --json databaseId -q 'length')
+          q=$(gh run list -R "$GITHUB_REPOSITORY" -w collect-pr-occupancy -e workflow_dispatch \
+                -s queued --json databaseId -q 'length')
+          if [ "$n" = "0" ] && [ "$q" = "0" ]; then
+            echo "aucune collecte en cours → relance"
+            gh workflow run collect_pr.yml -R "$GITHUB_REPOSITORY" --ref main
+          else
+            echo "collecte en cours ($n) / en attente ($q)"
+          fi
+
+  collect:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install requests
-      - run: python scripts/02_collect_pr_occupancy.py
-      - name: commit
+      - name: relevés toutes les 10 min pendant ~5h30
         run: |
           git config user.name "pr-collector"
           git config user.email "actions@users.noreply.github.com"
-          git add data/raw/pr_cfl
-          git commit -m "P+R snapshot $(date -u +%FT%TZ)" || exit 0
-          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          end=$(( $(date +%s) + 330*60 ))
+          while [ "$(date +%s)" -lt "$end" ]; do
+            python scripts/02_collect_pr_occupancy.py || true
+            git add data/raw/pr_cfl
+            if git commit -qm "P+R snapshot $(date -u +%FT%TZ)"; then
+              for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 10; done
+            fi
+            sleep 600
+          done
+      - name: relancer la chaîne
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run collect_pr.yml -R "$GITHUB_REPOSITORY" --ref main
