@@ -1,0 +1,32 @@
+"""Surfaces de stationnement par commune, pour tout le pays (inventaire MMTP 2022).
+
+Lit uniquement les attributs (sans géométrie) du GeoPackage national → rapide.
+Shape_Area est en m² (projection LUREF, EPSG:2169).
+
+Sortie : data/processed/stationnement_surfaces_national.csv
+"""
+from pathlib import Path
+
+import pyogrio
+
+ROOT = Path(__file__).resolve().parents[1]
+gpkg = next((ROOT / "data/raw/utilisation-du-sol-pour-les-transports-2022").glob("*.gpkg"))
+layer = next(l for l, _ in pyogrio.list_layers(gpkg) if l.startswith("Vehrkers"))
+
+df = pyogrio.read_dataframe(gpkg, layer=layer, read_geometry=False,
+                            columns=["Kommune", "Nutzung", "Park_Bauar", "Park_Nutzu", "Ebene", "Shape_Area"])
+df["Park_Bauar"] = df.Park_Bauar.fillna("").str.strip()
+df["Park_Nutzu"] = df.Park_Nutzu.fillna("").str.strip()
+
+park = df[df.Nutzung == "Park-/Abstellflaeche"]
+car = park[park.Park_Nutzu.str.startswith("MIV")]          # MIV = transport individuel motorisé (voitures)
+out = (df.groupby("Kommune").Shape_Area.sum().rename("surface_transport_m2").to_frame()
+       .join(df[df.Nutzung == "Strasse"].groupby("Kommune").Shape_Area.sum().rename("surface_chaussee_m2"))
+       .join(car.groupby("Kommune").Shape_Area.sum().rename("stationnement_voitures_m2"))
+       .join(car.groupby("Kommune").size().rename("nb_surfaces_stationnement"))
+       .join(car[car.Ebene.astype(str) != "0"].groupby("Kommune").Shape_Area.sum().rename("stationnement_hors_sol_m2"))
+       .fillna(0).round(0).reset_index())
+out.to_csv(ROOT / "data/processed/stationnement_surfaces_national.csv", index=False)
+print(out.sort_values("stationnement_voitures_m2", ascending=False).head(15).to_string())
+print("\nNutzung (pays) :\n", df.groupby("Nutzung").Shape_Area.sum().sort_values(ascending=False).round(0).to_string())
+print("\nPark_Nutzu (pays) :\n", park.groupby("Park_Nutzu").Shape_Area.agg(["count", "sum"]).round(0).to_string())
