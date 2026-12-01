@@ -1,8 +1,7 @@
 .venv/
 __pycache__/
 .ipynb_checkpoints/
-# données brutes re-téléchargeables (sauf la collecte P+R, qui n'est pas reproductible a posteriori)
-data/raw/*
-!data/raw/pr_cfl/
-data/processed/
-*.gpkg
+*.egg-info/
+# seul le GeoPackage national (312 Mo) reste hors du dépôt : il est re-téléchargeable,
+# et l'extrait Mersch est versionné dans data/processed/
+data/raw/utilisation-du-sol-pour-les-transports-2022/*.gpkg

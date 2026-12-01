@@ -1,0 +1,33 @@
+# Télécharge les données sources, les inspecte et versionne les extraits légers.
+# Lancement manuel (onglet Actions → prepare-data → Run workflow).
+name: prepare-data
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-writes
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/01_download_datapublic.py --big
+      - run: python scripts/03_osm_mersch.py
+      - run: python scripts/04_inspect_and_extract.py
+      - name: commit
+        run: |
+          git config user.name "data-prep"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data
+          git commit -m "Données sources + inspection $(date -u +%FT%TZ)" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
