@@ -54,7 +54,7 @@ jobs:
             python scripts/02_collect_pr_occupancy.py || true
             git add data/raw/pr_cfl
             if git commit -qm "P+R snapshot $(date -u +%FT%TZ)"; then
-              for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 10; done
+              for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && break; sleep 10; done
             fi
             sleep 600
           done
