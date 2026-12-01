@@ -21,7 +21,19 @@ RAW, PROC = ROOT / "data/raw", ROOT / "data/processed"
 
 def norm(s) -> str:
     s = unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode()
-    return re.sub(r"[\s\-]+", " ", s.upper()).strip()
+    return re.sub(r"[^A-Z0-9()]+", " ", s.upper()).strip()
+
+
+# Orthographes de communes qui diffèrent entre sources (MMTP en allemand / coquilles) → nom RNPP normalisé
+COMMUNE_ALIASES = {
+    "LUXEMBURG": "LUXEMBOURG", "KAEERJENG": "KAERJENG", "TROISVERSAGES": "TROISVIERGES",
+    "RUMELDANGE": "RUMELANGE", "VALLE DE L ERNZ": "VALLEE DE L ERNZ", "GOUSSBUS WAL": "GROUSSBUS WAL",
+}
+
+
+def norm_commune(s) -> str:
+    k = norm(s)
+    return COMMUNE_ALIASES.get(k, k)
 
 
 def read_any(path: Path, **kw) -> pd.DataFrame:
@@ -76,6 +88,7 @@ print(f"voitures non rattachées à une commune : {int(unmatched.sum())} "
       f"({unmatched.sum() / cars.TOTAL.sum():.1%}) – ex. {list(unmatched.index[:5])}")
 cars = cars.groupby(["date", "COMMUNE"])[["TOTAL", "PERSONNE_PHYSIQUE", "PERSONNE_MORALE"]].sum().reset_index()
 
+pop["COMMUNE"] = pop.LOC.map(loc2com)   # découpage communal le plus récent (fusions de communes)
 pop_com = pop.groupby(["date", "COMMUNE"]).POPULATION.sum().reset_index()
 pop_com["d"] = pd.to_datetime(pop_com.date)
 cars["d"] = pd.to_datetime(cars.date)
@@ -90,4 +103,14 @@ print(f"voitures_commune : {cars.date.nunique()} dates × {cars.COMMUNE.nunique(
 nat = PROC / "stationnement_surfaces_national.csv"
 if nat.exists():
     s = pd.read_csv(nat)
+    s["K"] = s.Kommune.map(norm_commune)
+    com = pd.Series(pop.COMMUNE.unique())
+    s["COMMUNE"] = s.K.map(dict(zip(com.map(norm_commune), com)))
+    print("communes MMTP non appariées :", s[s.COMMUNE.isna()].Kommune.tolist())
+    last = pd.read_csv(PROC / "voitures_commune.csv")
+    last = last[last.date == "2022-01-01"]          # inventaire MMTP = 1er semestre 2022
+    s = s.drop(columns="K").merge(last[["COMMUNE", "TOTAL", "POPULATION"]], on="COMMUNE", how="left")
+    s["m2_stationnement_par_voiture"] = s.stationnement_voitures_m2 / s.TOTAL
+    s["m2_stationnement_par_habitant"] = s.stationnement_voitures_m2 / s.POPULATION
     s.to_csv(PROC / "stationnement_commune.csv", index=False)
+    print(f"stationnement_commune : {s.m2_stationnement_par_voiture.notna().sum()} communes")
