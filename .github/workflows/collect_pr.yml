@@ -1,0 +1,30 @@
+# Relève l'occupation des P+R CFL toutes les ~15 min et commit le CSV dans le dépôt.
+# Avantage : tourne même quand le portable est éteint, et le jury voit la collecte (reproductible).
+# Remarque : GitHub peut retarder les crons de quelques minutes – sans importance ici.
+name: collect-pr-occupancy
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python scripts/02_collect_pr_occupancy.py
+      - name: commit
+        run: |
+          git config user.name "pr-collector"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/raw/pr_cfl
+          git commit -m "P+R snapshot $(date -u +%FT%TZ)" || echo "rien à commit"
+          git push

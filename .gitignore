@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# données brutes re-téléchargeables (sauf la collecte P+R, qui n'est pas reproductible a posteriori)
+data/raw/*
+!data/raw/pr_cfl/
+data/processed/
+*.gpkg
