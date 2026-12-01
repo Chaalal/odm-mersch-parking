@@ -23,7 +23,19 @@ print("Commune :", commune["display_name"].iloc[0])
 
 # 2. Parkings : surfaces, parkings souterrains/silos, places isolées
 tags = {"amenity": ["parking", "parking_space"], "parking": True}
-pk = ox.features_from_polygon(poly, tags)
+# l'instance Overpass principale refuse parfois les connexions → serveurs de secours
+pk = None
+for url in ["https://overpass-api.de/api", "https://overpass.kumi.systems/api",
+            "https://overpass.private.coffee/api", "https://maps.mail.ru/osm/tools/overpass/api"]:
+    ox.settings.overpass_url = url
+    try:
+        pk = ox.features_from_polygon(poly, tags)
+        print("Overpass :", url)
+        break
+    except Exception as e:
+        print(f"Overpass indisponible ({url}) : {e.__class__.__name__}")
+if pk is None:
+    raise SystemExit("Aucun serveur Overpass joignable")
 keep = [c for c in ["amenity", "parking", "name", "capacity", "access", "fee",
                     "operator", "park_ride", "maxstay", "geometry"] if c in pk.columns]
 pk = pk[keep].reset_index()

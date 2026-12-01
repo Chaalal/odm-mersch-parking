@@ -23,6 +23,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python scripts/01_download_datapublic.py --big
       - run: python scripts/03_osm_mersch.py
+        continue-on-error: true
       - run: python scripts/04_inspect_and_extract.py
       - name: commit
         run: |
