@@ -1,7 +1,9 @@
 """Surfaces de stationnement par commune, pour tout le pays (inventaire MMTP 2022).
 
-Lit uniquement les attributs (sans géométrie) du GeoPackage national → rapide.
-Shape_Area est en m² (projection LUREF, EPSG:2169).
+Les surfaces sont calculées à partir des géométries en LUREF (EPSG:2169).
+ATTENTION : ne pas utiliser les champs Shape_Area / Shape_Length du fichier. Ils ont manifestement été calculés
+en Web Mercator : ils surestiment toutes les surfaces d'un facteur ≈ 2,39 (= 1/cos²(latitude)) et les longueurs
+d'un facteur ≈ 1,55, de façon constante (vérifié sur les 4 553 surfaces de Mersch, écart-type du rapport 0,001).
 
 Sortie : data/processed/stationnement_surfaces_national.csv
 """
@@ -13,8 +15,13 @@ ROOT = Path(__file__).resolve().parents[1]
 gpkg = next((ROOT / "data/raw/utilisation-du-sol-pour-les-transports-2022").glob("*.gpkg"))
 layer = next(l for l, _ in pyogrio.list_layers(gpkg) if l.startswith("Vehrkers"))
 
-df = pyogrio.read_dataframe(gpkg, layer=layer, read_geometry=False,
+df = pyogrio.read_dataframe(gpkg, layer=layer,
                             columns=["Kommune", "Nutzung", "Park_Bauar", "Park_Nutzu", "Ebene", "Shape_Area"])
+df["area_m2"] = df.geometry.to_crs(2169).area
+ratio = (df.Shape_Area / df.area_m2).describe()
+print("contrôle Shape_Area / surface réelle :", ratio[["mean", "std", "min", "max"]].round(3).to_dict())
+df["Shape_Area"] = df["area_m2"]          # toutes les agrégations ci-dessous utilisent la surface réelle
+df = df.drop(columns="geometry")
 df["Park_Bauar"] = df.Park_Bauar.fillna("").str.strip()
 df["Park_Nutzu"] = df.Park_Nutzu.fillna("").str.strip()
 
