@@ -13,7 +13,6 @@ dependencies = [
     "geopandas>=1.0",
     "pyogrio>=0.9",         # lecture rapide du GeoPackage 312 Mo, avec filtre bbox
     "shapely>=2.0",
-    "osmnx>=2.0",           # limite communale + parkings OpenStreetMap
     # visualisation
     "matplotlib>=3.8",
     "plotly>=5.20",

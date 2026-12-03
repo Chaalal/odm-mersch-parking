@@ -2,7 +2,7 @@
 
 Sorties (légères, versionnées dans le dépôt) :
     data/inspect/*.txt                         – aperçu de chaque fichier (colonnes, types, 15 premières lignes)
-    data/processed/mersch_transport_landuse.gpkg – surfaces transport découpées sur la commune
+    data/processed/mersch_transport_landuse.gpkg – surfaces transport de la commune (champ Kommune = 'Mersch')
     data/inspect/landuse_mersch_summary.txt    – surfaces (m²) par catégorie pour chaque colonne textuelle
 """
 from pathlib import Path
@@ -55,8 +55,8 @@ for f in sorted(RAW.rglob("*")):
     except Exception as e:
         print("✗", f.name, e)
 
-# 2. GeoPackage MMTP : découpage sur la commune de Mersch
-commune = gpd.read_file(PROC / "mersch_commune.gpkg")
+# 2. GeoPackage MMTP : extrait de la commune de Mersch
+# On filtre sur le champ « Kommune » de l'inventaire lui-même (pas de limite communale externe).
 for gpkg in RAW.rglob("*.gpkg"):
     layers = pyogrio.list_layers(gpkg)
     lines = [f"# {gpkg.name}", f"couches: {layers.tolist()}"]
@@ -64,11 +64,11 @@ for gpkg in RAW.rglob("*.gpkg"):
     for layer, _geomtype in layers:
         info = pyogrio.read_info(gpkg, layer=layer)
         lines += ["", f"## {layer}  crs={info['crs']}  n={info['features']}  champs={list(info['fields'])}"]
-        com = commune.to_crs(info["crs"]) if info["crs"] else commune
-        gdf = gpd.read_file(gpkg, layer=layer, bbox=tuple(com.total_bounds))
+        if "Kommune" not in info["fields"]:
+            continue
+        gdf = gpd.read_file(gpkg, layer=layer, where="Kommune = 'Mersch'")
         if gdf.empty:
             continue
-        gdf = gpd.clip(gdf, com)
         gdf["layer"] = layer
         gdf["area_m2"] = gdf.to_crs(2169).area
         gdf["length_m"] = gdf.to_crs(2169).length
@@ -82,4 +82,4 @@ for gpkg in RAW.rglob("*.gpkg"):
     if parts:
         pd.concat(parts).pipe(gpd.GeoDataFrame).to_file(PROC / "mersch_transport_landuse.gpkg", driver="GPKG")
     (INS / "landuse_mersch_summary.txt").write_text("\n".join(lines))
-    print("✓ GeoPackage découpé sur Mersch")
+    print("✓ GeoPackage : extrait de la commune de Mersch")

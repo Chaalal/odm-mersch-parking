@@ -21,7 +21,9 @@ Sans uv : `python -m venv .venv`, l'activer, puis `pip install -e .`
 ```bash
 uv run python scripts/02_collect_pr_occupancy.py --loop 600   # À LANCER EN PREMIER (voir ci-dessous)
 uv run python scripts/01_download_datapublic.py --big         # jeux data.public.lu (+ GeoPackage 312 Mo)
-uv run python scripts/03_osm_mersch.py                        # limite communale + parkings OSM
+uv run python scripts/04_inspect_and_extract.py               # aperçu des fichiers + extrait MMTP de Mersch
+uv run python scripts/06_parking_national.py                  # surfaces de stationnement par commune
+uv run python scripts/05_build_tables.py                      # tables propres population / véhicules / stationnement
 # puis notebooks/analyse_mersch.ipynb
 ```
 
