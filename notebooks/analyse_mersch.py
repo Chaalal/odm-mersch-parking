@@ -256,6 +256,12 @@ except Exception as e:  # carte facultative (geopandas absent ou fichier non gé
 # public que la plupart des communes du pays et que ses voisines. **→ L'hypothèse B n'est pas soutenue** :
 # créer des places supplémentaires n'est pas, a priori, la réponse.
 #
+# *Contrôle qualité :* les champs `Shape_Area` / `Shape_Length` livrés avec le fichier ne sont **pas** utilisables :
+# ils surestiment toutes les surfaces d'un facteur constant ≈ 2,39 (longueurs ≈ 1,55), soit exactement la déformation
+# de la projection Web Mercator à la latitude du Luxembourg (1/cos² 49,75°). Les surfaces sont donc recalculées à partir
+# des géométries en LUREF (EPSG:2169). Le facteur étant quasi identique dans tout le pays, le *classement* des communes
+# n'en dépend pas, mais les m² absolus seraient faux de 140 %. À signaler au producteur de la donnée.
+#
 # *Limites :* une surface n'est pas un nombre de places (allées, accès) ; l'inventaire ne dit pas si les places
 # sont gratuites, payantes, à durée limitée ou réservées ; les communes centres (Mersch, Ettelbruck) ont
 # logiquement plus de parkings car elles accueillent des visiteurs — c'est justement la question de l'hypothèse C.
