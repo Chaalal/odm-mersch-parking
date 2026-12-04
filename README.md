@@ -14,17 +14,23 @@ uv sync                      # crée .venv et installe les dépendances (génèr
 uv run jupyter lab           # ouvre JupyterLab
 ```
 
-Sans uv : `python -m venv .venv`, l'activer, puis `pip install -e .`
+Sans uv : `python -m venv .venv`, l'activer, puis `pip install -r requirements.txt`
 
 ## Reproduire l'analyse
 
 ```bash
-uv run python scripts/02_collect_pr_occupancy.py --loop 600   # À LANCER EN PREMIER (voir ci-dessous)
+git pull                                                      # récupérer les derniers relevés P+R
 uv run python scripts/01_download_datapublic.py --big         # jeux data.public.lu (+ GeoPackage 312 Mo)
 uv run python scripts/04_inspect_and_extract.py               # aperçu des fichiers + extrait MMTP de Mersch
 uv run python scripts/06_parking_national.py                  # surfaces de stationnement par commune
 uv run python scripts/05_build_tables.py                      # tables propres population / véhicules / stationnement
-# puis notebooks/analyse_mersch.ipynb
+# puis ouvrir notebooks/analyse_mersch.ipynb et « Run All »
+```
+
+La collecte P+R (`scripts/02_collect_pr_occupancy.py`) tourne en continu sur GitHub Actions et enregistre ses relevés
+dans `data/raw/pr_cfl/` : inutile de la lancer en local, un `git pull` suffit pour récupérer les données.
+
+```
 ```
 
 
