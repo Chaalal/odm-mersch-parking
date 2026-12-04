@@ -30,9 +30,7 @@ uv run python scripts/05_build_tables.py                      # tables propres p
 La collecte P+R (`scripts/02_collect_pr_occupancy.py`) tourne en continu sur GitHub Actions et enregistre ses relevés
 dans `data/raw/pr_cfl/` : inutile de la lancer en local, un `git pull` suffit pour récupérer les données.
 
-```
-```
-
+## Structure
 
 ```
 scripts/      collecte et préparation (numérotés dans l'ordre d'exécution)
