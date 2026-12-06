@@ -1,0 +1,30 @@
+name: rendu-livrable
+on:
+  push:
+    paths: [".github/workflows/rendu_livrable.yml"]
+permissions:
+  contents: write
+jobs:
+  rendu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Chaalal/mersch-stationnement
+          path: livrable
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r livrable/requirements.txt nbconvert ipykernel
+      - run: cd livrable && python telecharger.py
+      - run: |
+          cd livrable
+          jupyter nbconvert --to notebook --execute --inplace notebooks/stationnement_mersch.ipynb
+          jupyter nbconvert --to html --no-input --output-dir ../rendu_livrable notebooks/stationnement_mersch.ipynb
+          cp notebooks/stationnement_mersch.ipynb ../rendu_livrable/
+          cp data/processed/*.csv ../rendu_livrable/
+          git log -1 --format=%h > ../rendu_livrable/version.txt
+      - run: |
+          git config user.name rendu && git config user.email rendu@example.com
+          git add rendu_livrable && git commit -m "rendu temporaire du livrable" && git push
