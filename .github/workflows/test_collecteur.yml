@@ -1,0 +1,18 @@
+name: test-collecteur
+on:
+  push:
+    paths: ["test_collecteur/**"]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          cd test_collecteur && mkdir -p data/raw
+          timeout 40 python collecter_pr.py || true
+          echo "=== CSV ===" && cat data/raw/pr_occupation.csv
+          python -c "import json,urllib.request as u; r=u.urlopen('https://pr-mobile-a.cfl.lu/OpenData/ParkAndRide/'); print([p['id']+' '+p['name'] for p in json.load(r)])"
+          python -c "import urllib.request as u; r=u.urlopen('https://pr-mobile-a.cfl.lu/OpenData/ParkAndRide/LZ6ZJ'); print(r.status, r.read()[:200])" || true
